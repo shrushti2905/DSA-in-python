@@ -95,3 +95,4 @@ pq.display_next()
 pq.dequeue()
 
 pq.display_all()
+pq.display_next()
